@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serenity Resort & Villa - Luxury Getaway</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="logo">
+                <i class="fas fa-palm-tree"></i>
+                <span>Serenity</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#rooms">Rooms & Villas</a></li>
+                <li><a href="#amenities">Amenities</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <button class="btn-book" onclick="scrollToSection('contact')">Book Now</button>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="fade-in">Experience Luxury & Tranquility</h1>
+            <p class="fade-in delay-1">Your perfect getaway awaits at Serenity Resort & Villa</p>
+            <div class="hero-buttons fade-in delay-2">
+                <button class="btn-primary" onclick="scrollToSection('rooms')">Explore Rooms</button>
+                <button class="btn-secondary" onclick="scrollToSection('about')">Learn More</button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Booking Bar -->
+    <div class="booking-bar">
+        <div class="container">
+            <form class="booking-form" id="bookingForm">
+                <div class="form-group">
+                    <label><i class="fas fa-calendar-alt"></i> Check-in</label>
+                    <input type="date" id="checkin" required>
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-calendar-alt"></i> Check-out</label>
+                    <input type="date" id="checkout" required>
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-user"></i> Adults</label>
+                    <select id="adults">
+                        <option value="1">1 Adult</option>
+                        <option value="2" selected>2 Adults</option>
+                        <option value="3">3 Adults</option>
+                        <option value="4">4 Adults</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-child"></i> Children</label>
+                    <select id="children">
+                        <option value="0">No Children</option>
+                        <option value="1">1 Child</option>
+                        <option value="2">2 Children</option>
+                        <option value="3">3 Children</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-search">
+                    <i class="fas fa-search"></i> Check Availability
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <span class="subtitle">Welcome to Serenity</span>
+                    <h2>A Paradise Away From Home</h2>
+                    <p>Nestled between pristine beaches and lush tropical gardens, Serenity Resort & Villa offers an unforgettable escape from the ordinary. Our luxury accommodations combine modern elegance with traditional charm.</p>
+                    <p>Whether you're seeking a romantic getaway, family vacation, or peaceful retreat, our dedicated team ensures every moment exceeds your expectations.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number" data-target="50">0</span>
+                            <span class="stat-label">Luxury Rooms</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-target="15">0</span>
+                            <span class="stat-label">Private Villas</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-target="5">0</span>
+                            <span class="stat-label">Restaurants</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-target="1000">0</span>
+                            <span class="stat-label">Happy Guests</span>
+                        </div>
+                    </div>
+                    <button class="btn-primary">Discover More</button>
+                </div>
+                <div class="about-images">
+                    <div class="image-grid">
+                        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600" alt="Resort View" class="main-image">
+                        <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?w=400" alt="Luxury Interior" class="small-image top">
+                        <img src="https://images.unsplash.com/photo-1571896349842-6e53ce41e8f2?w=400" alt="Pool Area" class="small-image bottom">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms & Villas Section -->
+    <section class="rooms" id="rooms">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Accommodations</span>
+                <h2>Our Rooms & Villas</h2>
+                <p>Choose from our selection of luxury rooms and private villas</p>
+            </div>
+            <div class="room-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="deluxe">Deluxe Rooms</button>
+                <button class="filter-btn" data-filter="suite">Suites</button>
+                <button class="filter-btn" data-filter="villa">Private Villas</button>
+            </div>
+            <div class="rooms-grid">
+                <div class="room-card" data-category="deluxe">
+                    <div class="room-image">
+                        <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=600" alt="Deluxe Ocean View">
+                        <div class="room-badge">Popular</div>
+                    </div>
+                    <div class="room-info">
+                        <h3>Deluxe Ocean View</h3>
+                        <p class="room-description">Wake up to breathtaking ocean views in this spacious deluxe room</p>
+                        <div class="room-features">
+                            <span><i class="fas fa-bed"></i> King Bed</span>
+                            <span><i class="fas fa-ruler-combined"></i> 45 m²</span>
+                            <span><i class="fas fa-user"></i> 2 Guests</span>
+                        </div>
+                        <div class="room-price">
+                            <span class="price">$250</span>
+                            <span class="period">/ night</span>
+                        </div>
+                        <button class="btn-room">View Details</button>
+                    </div>
+                </div>
+                <div class="room-card" data-category="suite">
+                    <div class="room-image">
+                        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=600" alt="Executive Suite">
+                    </div>
+                    <div class="room-info">
+                        <h3>Executive Suite</h3>
+                        <p class="room-description">Luxury suite with separate living area and premium amenities</p>
+                        <div class="room-features">
+                            <span><i class="fas fa-bed"></i> King Bed</span>
+                            <span><i class="fas fa-ruler-combined"></i> 75 m²</span>
+                            <span><i class="fas fa-user"></i> 3 Guests</span>
+                        </div>
+                        <div class="room-price">
+                            <span class="price">$450</span>
+                            <span class="period">/ night</span>
+                        </div>
+                        <button class="btn-room">View Details</button>
+                    </div>
+                </div>
+                <div class="room-card" data-category="villa">
+                    <div class="room-image">
+                        <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=600" alt="Beachfront Villa">
+                        <div class="room-badge featured">Featured</div>
+                    </div>
+                    <div class="room-info">
+                        <h3>Beachfront Villa</h3>
+                        <p class="room-description">Private villa with direct beach access and infinity pool</p>
+                        <div class="room-features">
+                            <span><i class="fas fa-bed"></i> 2 King Beds</span>
+                            <span><i class="fas fa-ruler-combined"></i> 200 m²</span>
+                            <span><i class="fas fa-user"></i> 4 Guests</span>
+                        </div>
+                        <div class="room-price">
+                            <span class="price">$850</span>
+                            <span class="period">/ night</span>
+                        </div>
+                        <button class="btn-room">View Details</button>
+                    </div>
+                </div>
+                <div class="room-card" data-category="deluxe">
+                    <div class="room-image">
+                        <img src="https://images.unsplash.com/photo-1598928506311-c55ded91a20c?w=600" alt="Garden Deluxe">
+                    </div>
+                    <div class="room-info">
+                        <h3>Garden Deluxe</h3>
+                        <p class="room-description">Serene room overlooking our tropical gardens</p>
+                        <div class="room-features">
+                            <span><i class="fas fa-bed"></i> Queen Bed</span>
+                            <span><i class="fas fa-ruler-combined"></i> 40 m²</span>
+                            <span><i class="fas fa-user"></i> 2 Guests</span>
+                        </div>
+                        <div class="room-price">
+                            <span class="price">$200</span>
+                            <span class="period">/ night</span>
+                        </div>
+                        <button class="btn-room">View Details</button>
+                    </div>
+                </div>
+                <div class="room-card" data-category="suite">
+                    <div class="room-image">
+                        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600" alt="Presidential Suite">
+                    </div>
+                    <div class="room-info">
+                        <h3>Presidential Suite</h3>
+                        <p class="room-description">Ultimate luxury with panoramic views and butler service</p>
+                        <div class="room-features">
+                            <span><i class="fas fa-bed"></i> King Bed</span>
+                            <span><i class="fas fa-ruler-combined"></i> 150 m²</span>
+                            <span><i class="fas fa-user"></i> 4 Guests</span>
+                        </div>
+                        <div class="room-price">
+                            <span class="price">$1200</span>
+                            <span class="period">/ night</span>
+                        </div>
+                        <button class="btn-room">View Details</button>
+                    </div>
+                </div>
+                <div class="room-card" data-category="villa">
+                    <div class="room-image">
+                        <img src="https://images.unsplash.com/photo-1600596542815-e32c2159f828?w=600" alt="Family Villa">
+                    </div>
+                    <div class="room-info">
+                        <h3>Family Villa</h3>
+                        <p class="room-description">Spacious villa perfect for families with private garden</p>
+                        <div class="room-features">
+                            <span><i class="fas fa-bed"></i> 3 Bedrooms</span>
+                            <span><i class="fas fa-ruler-combined"></i> 250 m²</span>
+                            <span><i class="fas fa-user"></i> 6 Guests</span>
+                        </div>
+                        <div class="room-price">
+                            <span class="price">$950</span>
+                            <span class="period">/ night</span>
+                        </div>
+                        <button class="btn-room">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <section class="amenities" id="amenities">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">What We Offer</span>
+                <h2>World-Class Amenities</h2>
+                <p>Everything you need for a perfect stay</p>
+            </div>
+            <div class="amenities-grid">
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i class="fas fa-swimming-pool"></i>
+                    </div>
+                    <h3>Infinity Pool</h3>
+                    <p>Stunning infinity pool with ocean views and poolside service</p>
+                </div>
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <h3>Luxury Spa</h3>
+                    <p>Rejuvenate with our world-class spa treatments and therapies</p>
+                </div>
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Fine Dining</h3>
+                    <p>5 restaurants featuring international and local cuisine</p>
+                </div>
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>Fitness Center</h3>
+                    <p>State-of-the-art gym with personal trainers available</p>
+                </div>
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <h3>Free WiFi</h3>
+                    <p>High-speed internet throughout the resort</p>
+                </div>
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i class="fas fa-cocktail"></i>
+                    </div>
+                    <h3>Beach Bar</h3>
+                    <p>Tropical cocktails and refreshments steps from the sand</p>
+                </div>
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i class="fas fa-concierge-bell"></i>
+                    </div>
+                    <h3>24/7 Concierge</h3>
+                    <p>Dedicated staff to assist with all your needs</p>
+                </div>
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>Airport Transfer</h3>
+                    <p>Complimentary shuttle service to and from the airport</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Photo Gallery</span>
+                <h2>Capture The Moment</h2>
+                <p>Explore the beauty of Serenity Resort through our gallery</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item large">
+                    <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?w=800" alt="Resort Overview">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=400" alt="Pool Sunset">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=400" alt="Beach View">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=400" alt="Hotel Exterior">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=400" alt="Room Interior">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item large">
+                    <img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=800" alt="Spa Treatment">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Testimonials</span>
+                <h2>What Our Guests Say</h2>
+            </div>
+            <div class="testimonial-slider" id="testimonialSlider">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"An absolutely magical experience! The staff went above and beyond to make our honeymoon special. The beachfront villa was stunning."</p>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="Sarah M.">
+                        <div>
+                            <h4>Sarah Mitchell</h4>
+                            <span>United Kingdom</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Perfect family vacation! The kids loved the pool and beach activities. We'll definitely be returning next year."</p>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="John D.">
+                        <div>
+                            <h4>John Davidson</h4>
+                            <span>Australia</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The spa treatments were incredible. This resort truly understands luxury and relaxation. Highly recommended!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Emma L.">
+                        <div>
+                            <h4>Emma Laurent</h4>
+                            <span>France</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="slider-controls">
+                <button class="slider-btn prev" onclick="prevTestimonial()"><i class="fas fa-chevron-left"></i></button>
+                <button class="slider-btn next" onclick="nextTestimonial()"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <span class="subtitle">Get In Touch</span>
+                    <h2>Plan Your Visit</h2>
+                    <p>Ready to experience paradise? Contact us today to book your stay or learn more about what we offer.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Address</h4>
+                                <p>Jl. Pantai Indah No. 88, Bali 80361, Indonesia</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+62 361 123 4567</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>reservations@serenityresort.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Check-in/out</h4>
+                                <p>Check-in: 2:00 PM | Check-out: 12:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Send Us a Message</h3>
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <input type="text" placeholder="Your Name" required>
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-row">
+                            <input type="tel" placeholder="Phone Number">
+                            <select>
+                                <option value="">Subject</option>
+                                <option value="reservation">Reservation Inquiry</option>
+                                <option value="event">Event Booking</option>
+                                <option value="general">General Question</option>
+                            </select>
+                        </div>
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit" class="btn-submit">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <i class="fas fa-palm-tree"></i>
+                        <span>Serenity</span>
+                    </a>
+                    <p>Your luxury escape to paradise. Experience world-class service and breathtaking views.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#rooms">Rooms & Villas</a></li>
+                        <li><a href="#amenities">Amenities</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Spa & Wellness</a></li>
+                        <li><a href="#">Fine Dining</a></li>
+                        <li><a href="#">Events & Weddings</a></li>
+                        <li><a href="#">Airport Transfer</a></li>
+                        <li><a href="#">Tours & Activities</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for exclusive offers and updates</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit"><i class="fas fa-arrow-right"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Serenity Resort & Villa. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for Room Details -->
+    <div class="modal" id="roomModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+            <div class="modal-body" id="modalBody">
+                <!-- Content will be dynamically inserted -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop" onclick="scrollToTop()">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
